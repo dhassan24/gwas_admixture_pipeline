@@ -1,0 +1,14 @@
+name: gwas-ancestry
+channels:
+  - bioconda
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - plink=1.90b6.21
+  - pandas
+  - numpy
+  - matplotlib
+  - streamlit
+  - plotly
+  - pip

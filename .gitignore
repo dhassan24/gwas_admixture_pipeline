@@ -1,0 +1,39 @@
+# Genomic data files (large / not meant for version control)
+*.vcf
+*.vcf.gz
+*.bed
+*.bim
+*.fam
+*.ped
+*.map
+*.frq
+*.het
+*.genome
+*.ld
+*.prune.in
+*.prune.out
+*.assoc
+*.qopt
+*.nosex
+*.log
+
+# Reference panels / large data
+data/*
+!data/.gitkeep
+
+# Generated CSVs (regenerate via qopt_to_csv.sh)
+admixture_results.csv
+
+# SQLite databases (not part of repo scope yet)
+*.db
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Conda / env
+.conda/
+
+# OS noise
+.DS_Store
